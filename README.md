@@ -97,26 +97,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Costar Domain Security](https://apis.io/security/costar/costar-domain-security/)
-- [Costar Trust Center](https://apis.io/security/costar/costar-trust-center/)
+- [CoStar Group Domain Security](https://apis.io/security/costar/costar-domain-security/)
+- [CoStar Group Trust Center](https://apis.io/security/costar/costar-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Costar Plans Pricing](https://apis.io/plans/costar/costar-plans-pricing/)
+- [CoStar Group Plans Pricing](https://apis.io/plans/costar/costar-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Costar Rate Limits](https://apis.io/rate-limits/costar/costar-rate-limits/)
+- [CoStar Group Rate Limits](https://apis.io/rate-limits/costar/costar-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Costar Finops](https://apis.io/finops/costar/costar-finops/)
+- [CoStar Group Finops](https://apis.io/finops/costar/costar-finops/)
 
 ## Where to find this API
 
@@ -128,18 +128,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 15.5** — emerging · rubric 0.24.0 · scored 2026-10-20
+**Kin Score 13.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 72.3 |
+| Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.5** — human-only
+**Agent readiness 0.6** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -154,7 +154,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -162,8 +162,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/costar/](https://apis.io/providers/costar/).
 
